@@ -1,0 +1,10 @@
+{
+  "name": "futebol-feira",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "imagens": "node scripts/baixar-imagens.mjs",
+    "start": "npx serve ."
+  }
+}
